@@ -1,0 +1,71 @@
+name: update-subs
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # tick every 15 min; gate.py lets a build through about every 45 min
+  workflow_dispatch:          # manual run always builds
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-subs
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Freshness gate
+        id: gate
+        env:
+          MIN_AGE_MINUTES: "40"
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "run=$(python3 gate.py)" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install Xray-core
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/xray.zip" https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          unzip -q "$RUNNER_TEMP/xray.zip" xray -d "$RUNNER_TEMP"
+          chmod +x "$RUNNER_TEMP/xray"
+          echo "XRAY_BIN=$RUNNER_TEMP/xray" >> "$GITHUB_ENV"
+
+      - name: Build subscriptions
+        if: steps.gate.outputs.run == 'true'
+        env:
+          REAL_TEST: "1"        # "0" = only DNS + TCP check (no Xray test)
+          TEST_ROUNDS: "2"      # a config must pass every round
+          TEST_TIMEOUT: "8"     # seconds per request
+          TEST_MAX: "4000"      # max configs tested per run
+          TEST_BATCH: "100"     # configs per Xray process
+          MAX_PER_FILE: "300"   # configs per file; extra go to NL_2.txt, NL_3.txt ...
+          TG_PAGES: "5"         # pages (~20 msgs each) per Telegram channel
+          # TEST_HOST: cp.cloudflare.com
+          # TEST_PATH: /cdn-cgi/trace   (use /generate_204 if trace is ever blocked)
+        run: python -u update.py
+
+      - name: Commit changes
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "update subs $(date -u +'%F %H:%M') UTC"
+            git push
+          fi
