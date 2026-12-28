@@ -1,1 +1,2 @@
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%2028dff7
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%2040b822
