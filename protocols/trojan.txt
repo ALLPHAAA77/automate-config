@@ -1,5 +1,7 @@
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%2044a9e1
 trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#KR%20%F0%9F%87%B0%F0%9F%87%B7%20%7C%20TROJAN%20%7C%20180368
-trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%205e125d
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%2040b822
+trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?alpn=http/1.1&fp=chrome&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%2076f803
+trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=&type=tcp#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20TROJAN%20%7C%2021db19
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20TROJAN%20%7C%2045a5fe
+trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%2044a9e1
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%205e125d
