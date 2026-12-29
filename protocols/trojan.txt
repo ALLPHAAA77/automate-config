@@ -1,6 +1,6 @@
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%2028dff7
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%2044a9e1
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&path=/#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%2028dff7
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%2040b822
 trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&sni=43.200.1.210#KR%20%F0%9F%87%B0%F0%9F%87%B7%20%7C%20TROJAN%20%7C%20180368
 trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&type=tcp#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20TROJAN%20%7C%2021db19
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%2040b822
-trojan://SvCfTrojanbcdd0a945ddc@172.64.80.1:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%20b1727d
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20TROJAN%20%7C%2045a5fe
+trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%2044a9e1
