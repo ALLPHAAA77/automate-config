@@ -1,2 +1,2 @@
 trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%205e125d
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%2044a9e1
+trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%2044a9e1
