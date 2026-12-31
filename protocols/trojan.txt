@@ -1,8 +1,10 @@
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#LV%20%F0%9F%87%B1%F0%9F%87%BB%20%7C%20TROJAN%20%7C%2064bf13
 trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#LV%20%F0%9F%87%B1%F0%9F%87%BB%20%7C%20TROJAN%20%7C%206fcad2
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%2044a9e1
-trojan://SvCfTrojanbcdd0a945ddc@172.67.155.224:443?path=%2Ftrojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%201290d3
-trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%205e125d
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#KR%20%F0%9F%87%B0%F0%9F%87%B7%20%7C%20TROJAN%20%7C%20180368
+trojan://SvCfTrojanbcdd0a945ddc@172.67.155.224:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%201290d3
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20TROJAN%20%7C%2040b822
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%205e125d
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20TROJAN%20%7C%2045a5fe
 trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=&type=tcp#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20TROJAN%20%7C%2021db19
+trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#PL%20%F0%9F%87%B5%F0%9F%87%B1%20%7C%20TROJAN%20%7C%2035f1f0
+trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%2044a9e1
 trojan://81f683c3f594588c69c9494526a57f3d@171.15.37.203:59443?sni=ja304.magiclampcloud.cn&type=tcp#CN%20%F0%9F%87%A8%F0%9F%87%B3%20%7C%20TROJAN%20%7C%20f78203
