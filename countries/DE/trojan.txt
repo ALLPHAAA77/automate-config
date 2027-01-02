@@ -1,2 +1,3 @@
 trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?allowInsecure=0&sni=be1.vpnjantit.com#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%205e125d
+trojan://zvRKizLDqZZZ+BIwkIua50o+BQ3w2OLzk1tXIaGTjwk=@lm10.ehsanazizi-speed-server.com:2127?sni=lm10.ehsanazizi-speed-server.com&type=tcp&alpn=h2%2Chttp%2F1.1&fp=chrome#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%205a40ee
 trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20TROJAN%20%7C%2044a9e1
